@@ -1,16 +1,15 @@
-## Hi there 👋
+### 안녕하세요, 결제·정산 백엔드 개발자입니다
 
-<!--
-**AM05307/AM05307** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+카드·계좌 자동이체, 가상계좌, 정산 배치를 개발하고 운영합니다.
+VAN사·은행 같은 외부 기관 연동을 바꾸는 프로젝트를 주로 리드했습니다.
 
-Here are some ideas to get you started:
+**주로 하는 일**
+- 외부 기관 연동 전환: 무중단 컷오버, 신·구 이중화로 즉시 롤백할 수 있는 구조
+- 결제 안정성: 승인 타임아웃 시 망취소, 이중청구 방지, 청구결과·매입 대사
+- 레거시 전환: .NET 시스템을 Java/Spring으로 옮기고, AI로 레거시 로직 분석
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech**
+Java · Spring · Oracle · MySQL · MS-SQL · Git
+
+**Projects**
+- [baseline](https://github.com/AM05307/baseline): 외부 금융 API 수집 파이프라인(재시도·멱등 쓰기), 백테스트, 모의투자 실행 계층. 테스트 969개
